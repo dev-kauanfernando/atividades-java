@@ -1,0 +1,9 @@
+*.class
+
+*.log
+
+*.tmp
+
+/bin/
+/build/
+/out/
